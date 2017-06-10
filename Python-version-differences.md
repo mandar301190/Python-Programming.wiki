@@ -11,4 +11,4 @@ Result shows differences for three different used cases in python language.
 
 3)Unicode- Python 2 has ASCII str() types, separate unicode(), but no byte type and In Python 3, we finally have Unicode (utf-8) strings, and 2 byte classes: byte and bytearrays
 
-https://github.com/mandar301190/Python-Programming/blob/master/ICE%203/Documentation/Screenshot%20(158).png
+![](https://github.com/mandar301190/Python-Programming/blob/master/ICE%203/Documentation/Screenshot%20(158).png)
