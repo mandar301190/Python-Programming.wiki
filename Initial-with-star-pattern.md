@@ -1,6 +1,6 @@
-**Lab assignment-2**
+# **Lab assignment-2**
 
-Screenshots:-
+_Screenshots:-_
 
 ![](https://github.com/mandar301190/Python-Programming/blob/master/Lab%20assignment%202/Star%20pattern/Documentation/Screenshot%20(196).png)
 
