@@ -17,3 +17,5 @@ _Screenshots:-_
 ![](https://github.com/mandar301190/-Programming/blob/master/Lab%20assignment%203/Tic%20tac%20toe/Documentation/Screenshot%20(239).png)
 * Player 1(Angie) will have first chance to select first slot. player 1 will have `'X' `value by default and player 2 will have `'O'` by default value to select slot. If either player will match any of the winning combination then that player will be declared as winner.
 ![](https://github.com/mandar301190/Python-Programming/blob/master/Lab%20assignment%203/Tic%20tac%20toe/Documentation/Screenshot%20(240).png)
+
+![](https://github.com/mandar301190/Python-Programming/blob/master/Lab%20assignment%203/Tic%20tac%20toe/Documentation/Screenshot%20(241).png)
