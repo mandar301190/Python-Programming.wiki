@@ -8,7 +8,8 @@ _Screenshots:-_
 * Secondly defined winning combinations and draw combinations by using appropriate function as shown.
 
 ![](https://github.com/mandar301190/-Programming/blob/master/Lab%20assignment%203/Tic%20tac%20toe/Documentation/Screenshot%20(237).png)
-https://github.com/mandar301190/Python-Programming/blob/master/Lab%20assignment%203/Tic%20tac%20toe/Documentation/Screenshot%20(238).png
+
+![](https://github.com/mandar301190/Python-Programming/blob/master/Lab%20assignment%203/Tic%20tac%20toe/Documentation/Screenshot%20(238).png)
 
 * User should enter valid number value which has been already assigned to play. If user enters any character or letter then it will display error message as shown and again ask user to enter valid integer value and then game can continue. It will keep asking user for valid number until it does not enter appropriate number.
 * Board slot value has been assigned in the range of 1 to 9. So if user enters any number out of this range then it will display error message as shown.
